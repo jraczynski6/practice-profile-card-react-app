@@ -1,0 +1,14 @@
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.profile-card {
+  border: 1px solid black;
+  width: 250px;
+  max-width: 250px;
+}
