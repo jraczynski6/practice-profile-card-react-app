@@ -2,6 +2,7 @@ function ProfileCard(props) {
     return (
         <div className="profile-card">
             <h2>{props.name}</h2>
+            <img src={props.image} />
             <p>{props.age}</p>
             <p>{props.bio}</p>
         </div>
