@@ -41,6 +41,11 @@ body{
   font-weight: bold;  
 }
 
+.profile-image {
+  max-width: 100px;
+  max-height: 150px;
+}
+
 .profile-card p {
   color: #333;
   font-weight: lighter;
