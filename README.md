@@ -1,16 +1,51 @@
-# React + Vite
+Practice 2: React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Instructions
 
-Currently, two official plugins are available:
+You will create reusable components and practice passing data from a parent
+component to child components using props. This activity reinforces the concepts
+of props, dynamic rendering, and separation of concerns.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Part 1: Creating the Components
 
-## React Compiler
+1. Set Up a Components Folder
+○ Inside the src directory, create a folder named components.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. Create a ProfileCard.jsx File
+○ Define a ProfileCard functional component that accepts props for
+name, age, and bio.
+○ Render the data dynamically using props.
 
-## Expanding the ESLint configuration
+3. Create a ProfileContainer.jsx File
+○ Create a ProfileContainer functional component.
+○ Render multiple instances of ProfileCard with different data for each
+profile.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+4. Export Components
+○ Ensure that both ProfileCard and ProfileContainer are exported.
+Part 2: Combining Components in App.jsx
+
+1. Import Components
+○ Import ProfileContainer into App.jsx.
+
+2. Render the Container
+○ Add ProfileContainer inside the App component.
+
+Part 3: Styling
+
+1
+
+1. Update App.css
+○ Add basic styles to center the content, add spacing, and style each
+card. For example:
+
+■ Add a border and padding to each profile card.
+■ Use flexbox or grid for alignment.
+
+Deliverable A functional React app with:
+● A ProfileCard component that dynamically displays:
+○ A user’s name.
+○ Their age.
+○ A short bio.
+● A ProfileContainer component rendering multiple ProfileCard
+components with different data.
