@@ -5,10 +5,25 @@
   align-items: center;
   text-align: center;
   gap: 20px;
+  background-color: #ced1eb;
+  min-height: 1vh;
 }
 
 .profile-card {
-  border: 1px solid black;
+  border: 1px solid rgb(54, 54, 54);
+  border-radius: 10px;
   width: 250px;
   max-width: 250px;
+  background-color: #ebe8e8;
+}
+
+.profile-card h2 {
+  color: #333;
+  font-weight: bold;  
+}
+
+.profile-card p {
+  color: #333;
+  font-weight: lighter;
+  font-style: italic;
 }
